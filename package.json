@@ -1,9 +1,10 @@
 {
   "name": "yongshin-line-bot",
   "version": "1.0.0",
-  "main": "src/server.js",
+  "description": "永信・人生四季清單 × 四季拾光・自在奧捷 12 天 LINE 官方帳號機器人",
+  "main": "server.js",
   "engines": { "node": ">=18.0.0" },
-  "scripts": { "start": "node src/server.js" },
+  "scripts": { "start": "node server.js" },
   "dependencies": {
     "@line/bot-sdk": "^9.4.0",
     "dotenv": "^16.4.5",
